@@ -2,7 +2,7 @@
 
 # Hi, I'm Nusrat Kabir Nuha👋
 
-AI/ML Researcher Engineer | Software Quality Assurance Engineer
+AI/ML Research Engineer | Software Quality Assurance Engineer
 
 ---
 
